@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(lsof -iTCP:3000 -sTCP:LISTEN -n -P)",
+      "Bash(ps -p 514 -o comm=)",
+      "Bash(curl -s -m 5 http://localhost:5000/ -D - -o /dev/null)",
+      "Bash(npx vitest *)",
+      "Bash(npx playwright *)",
+      "Bash(echo \"=== exit: $? ===\")",
+      "Bash(kill 89035)",
+      "Bash(lsof -iTCP:5173 -sTCP:LISTEN -n -P)"
+    ]
+  }
+}
